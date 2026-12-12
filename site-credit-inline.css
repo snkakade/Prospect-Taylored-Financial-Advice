@@ -1,3 +1,4 @@
+/* Keep the brand mark and the complete credit in one row. */
 footer .site-credit-row {
   display: flex;
   grid-column: 1 / -1;
